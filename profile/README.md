@@ -1,6 +1,6 @@
-# OrchestrationAI
+# OrchestrationAI.com
 
-OrchestrationAI is an Abu Dhabi-based AI company working on AI training, inference, and research.
+OrchestrationAI.com is an Abu Dhabi-based AI company working on AI training, inference, and research.
 
 Our research programme studies how AI systems can help explore difficult mathematical questions and how formal tools such as Lean can make selected results checkable.
 
@@ -10,7 +10,11 @@ We publish papers, code, and supporting materials for selected projects. Each re
 
 ## Orly AI
 
-Orly AI is our locally run model, used to help guide research. Our work also draws on external AI tools. We aim to document contributions and verification scope clearly for each project.
+Orly AI is our local model, used to help guide research. Our work also draws on external AI tools. We aim to document contributions and verification scope clearly for each project.
+
+## Commercial focus
+
+Our commercial focus is AI training, inference, local and edge optimization, and agentic orchestration.
 
 ## Learn more
 
